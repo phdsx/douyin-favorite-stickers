@@ -6,8 +6,10 @@
 
 ## 安装
 
+**[一键安装油猴脚本](https://raw.githubusercontent.com/phdsx/douyin-favorite-stickers/main/douyin-favorite-stickers.user.js)**
+
 1. 在浏览器中安装并启用 [Tampermonkey](https://www.tampermonkey.net/)。
-2. 打开 [脚本文件](./douyin-favorite-stickers.user.js)，点击 GitHub 文件页上的 **Raw**。如果 Tampermonkey 弹出安装页，点击「安装」。如果浏览器显示源码或下载脚本文件，则在 Tampermonkey 中新建脚本，用该文件的全部内容替换默认模板，再保存。
+2. 点击上方的一键安装链接，再在 Tampermonkey 确认页点击「安装」。如果浏览器显示源码或下载脚本文件，可以在 Tampermonkey 中新建脚本，用[脚本文件](./douyin-favorite-stickers.user.js)的全部内容替换默认模板，再保存。
 3. 打开或刷新[抖音网页版](https://www.douyin.com/)，确认页面左下角出现「收藏表情导出」。
 
 ## 使用
